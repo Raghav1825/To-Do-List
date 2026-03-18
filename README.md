@@ -20,7 +20,7 @@ A simple frontend-only To‑Do List built with React and Vite. You can add tasks
 
 Assuming a standard React + Vite setup (`npm create vite@latest` → choose `react` → `javascript`):
 
-- `src/ToDoList.jsx` – the To‑Do List component (code you shared)
+- `src/to_do_list.jsx` – the To‑Do List component
 - `src/App.jsx` – root component that imports and renders `ToDoList`
 - `src/main.jsx` – Vite entry point that renders `App` into `#root`
 - `index.html` – Vite’s HTML template
